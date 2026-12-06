@@ -51,7 +51,10 @@ function FooterKatie({ onContact }) {
         <div style={{ margin: "44px 0 24px" }}><Divider onNavy ornament /></div>
         <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
           <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", margin: 0 }}>© 2026 CuraMagis. All rights reserved.</p>
-          <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", margin: 0 }}>Cura · care &nbsp;·&nbsp; Magis · more</p>
+          <div style={{ display: "flex", gap: 24, flexWrap: "wrap", alignItems: "center" }}>
+            <a href="/privacy" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", textDecoration: "none" }} onMouseEnter={(e) => (e.target.style.color = "var(--on-navy-soft)")} onMouseLeave={(e) => (e.target.style.color = "var(--on-navy-muted)")}>Privacy Policy</a>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", margin: 0 }}>Cura · care &nbsp;·&nbsp; Magis · more</p>
+          </div>
         </div>
       </div>
     </footer>
