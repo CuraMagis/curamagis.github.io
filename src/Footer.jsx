@@ -53,6 +53,7 @@ function FooterKatie({ onContact }) {
           <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", margin: 0 }}>© 2026 CuraMagis. All rights reserved.</p>
           <div style={{ display: "flex", gap: 24, flexWrap: "wrap", alignItems: "center" }}>
             <a href="/privacy" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", textDecoration: "none" }} onMouseEnter={(e) => (e.target.style.color = "var(--on-navy-soft)")} onMouseLeave={(e) => (e.target.style.color = "var(--on-navy-muted)")}>Privacy Policy</a>
+            <a href="/terms" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", textDecoration: "none" }} onMouseEnter={(e) => (e.target.style.color = "var(--on-navy-soft)")} onMouseLeave={(e) => (e.target.style.color = "var(--on-navy-muted)")}>Terms of Service</a>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--on-navy-muted)", margin: 0 }}>Cura · care &nbsp;·&nbsp; Magis · more</p>
           </div>
         </div>
